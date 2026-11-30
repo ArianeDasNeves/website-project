@@ -14,3 +14,6 @@ main {
     padding: 10px;
     box-shadow: 3px 3px 5px 0px #000000;
 }
+img.l {
+    float: right;
+}
